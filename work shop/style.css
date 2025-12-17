@@ -1,0 +1,17 @@
+h1{background-color: rgba(0, 255, 128, 0.79);
+text-align: center;
+font-family: cursive;
+font-size: 50px;font-weight: lighter;
+border:solid 15px blue;border-radius: 100%;
+font-weight: bolder;
+padding: 40px;
+margin: 10px;
+}
+h1:hover{color: chartreuse;background-color: rgba(18, 164, 222, 0.726);}
+h1:active{color: darkgreen;background-color: coral;}
+h2{background-color: #00ffff;text-align:center;font-family: Verdana, Geneva, Tahoma, sans-serif;font-weight: bolder;}
+h3{background-color: rgb(219, 158, 136);text-align:center;font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight:bolder;}
+h4{background-color: burlywood;text-align: center;font-family: monospace ;}
+h5{background-color: rgb(106, 199, 217);text-align: center;font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;}
+h6{background-color: deepskyblue;border: solid 5px rgb(4, 4, 4);}
